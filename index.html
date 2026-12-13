@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xulous | The Internet Toolbox</title>
+
+    <meta name="description" content="Useful online tools and beginner-friendly lessons about coding, computer hardware, and computer science.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF library -->
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+    <!-- QR Code library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">XULOUS<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#academy">Academy</a>
+            <a href="#tools">Tools</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <p class="eyebrow">WELCOME TO XULOUS</p>
+
+        <h1>
+            Simple tools.<br>
+            <span>Smarter solutions.</span>
+        </h1>
+
+        <p class="hero-text">
+            Useful online tools designed to make everyday
+            digital tasks easier, faster, and simpler.
+        </p>
+
+        <a href="#tools" class="main-button">
+            Explore Tools →
+        </a>
+
+        <p class="privacy-note">
+            🔒 Your files stay on your device.
+        </p>
+
+    </section>
+
+
+    <!-- LEARNING ACADEMY -->
+
+    <section class="section" id="academy">
+
+        <p class="eyebrow">XULOUS ACADEMY</p>
+
+        <h2>Explore. Learn. Understand.</h2>
+
+        <p class="section-description">
+            Discover how computers work and build your
+            technology skills one lesson at a time.
+        </p>
+
+        <div class="cards">
+
+            <!-- CODING ACADEMY -->
+
+            <article class="card">
+
+                <img
+                    src="https://images.openai.com/static-rsc-4/CHJDtfg6dsTqlM60FT0f7V3zWhlz_5gP_09XAjNPCdolm3G8bgzURQ0pOk2PZULZTS7EhgOhnSGpL6PZ8LRrn7C27Dc4o307JIdUyueskFlx-AB872T3qoyT_9yT9AhoFR4qfD61yfcdQpepF7woDEg_Ms1xOY5JRBQZQMl-ChemslE74MGAoTEaKADzwr_n?purpose=inline"
+                    alt="Python programming code editor"
+                    class="academy-image"
+                    loading="lazy"
+                >
+
+                <h3>Coding Academy</h3>
+
+                <p>
+                    Learn Python, HTML, CSS, and JavaScript
+                    through beginner-friendly lessons and
+                    coding exercises.
+                </p>
+
+                <a href="academy/coding.html" class="tool-link">
+                    Explore Coding →
+                </a>
+
+            </article>
+
+
+            <!-- HARDWARE ACADEMY -->
+
+            <article class="card">
+
+                <img
+                    src="https://images.openai.com/static-rsc-4/s6qmoCqtaQjBNRrwr572CmoaJ90tlssR9QwsKWGQ7Ng9MGZeZeg3cEoL953eXB-uh-KrPfXcMEXkZTDb6aS7NVaAOD3sj4Rejkj45f3lPkmxXLm1pBOPQK-ucBa2Hx6Jqi5h0PiRYipP-iGZI2UfNoVXTjwkRiCbnJOlodPQMqs?purpose=inline"
+                    alt="Computer motherboard and hardware components"
+                    class="academy-image"
+                    loading="lazy"
+                >
+
+                <h3>Hardware Academy</h3>
+
+                <p>
+                    Explore physical computer components
+                    and understand how each one works.
+                </p>
+
+                <a href="academy/hardware.html" class="tool-link">
+                    Explore Hardware →
+                </a>
+
+            </article>
+
+
+            <!-- COMPUTER SCIENCE ACADEMY -->
+
+            <article class="card">
+
+                <img
+                    src="https://images.openai.com/static-rsc-4/mQNwgaqmn7ADkxq1YQinIdAV0gIEVqhDL6mYXcZVtrZvhgsHQEhFdLLUufhv-Nufpz5k2blUCPncTrROYEHNY_TBKtSFywVqvDm_VjTOkvB2UpgR7JXjCDfK7RytWfolTxW_WiIFnxGOjcCRoCTSxVNauBgswuVoEijmmiCHDIQ?purpose=inline"
+                    alt="Transistors and digital logic gates"
+                    class="academy-image"
+                    loading="lazy"
+                >
+
+                <h3>Computer Science Academy</h3>
+
+                <p>
+                    Learn binary, logic gates, algorithms,
+                    electricity, and how computers process
+                    information.
+                </p>
+
+                <a href="academy/computer-science.html" class="tool-link">
+                    Explore Computer Science →
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORIGINAL TOOLBOX -->
+
+    <section class="section" id="tools">
+
+        <p class="eyebrow">OUR TOOLBOX</p>
+
+        <h2>What do you need today?</h2>
+
+        <p class="section-description">
+            Choose a tool and get things done.
+        </p>
+
+
+        <div class="cards">
+
+            <article class="card">
+                <div class="tool-icon">📄</div>
+                <h3>PDF Optimizer</h3>
+                <p>
+                    Re-save PDF files to reduce unnecessary
+                    file overhead.
+                </p>
+                <a href="#pdf-tool" class="tool-link">
+                    Open Tool →
+                </a>
+            </article>
+
+
+            <article class="card">
+                <div class="tool-icon">🖼️</div>
+                <h3>Image Compressor</h3>
+                <p>
+                    Reduce image file sizes with adjustable
+                    quality and format.
+                </p>
+                <a href="#image-tool" class="tool-link">
+                    Open Tool →
+                </a>
+            </article>
+
+
+            <article class="card">
+                <div class="tool-icon">▦</div>
+                <h3>QR Generator</h3>
+                <p>
+                    Turn links and text into downloadable
+                    QR codes.
+                </p>
+                <a href="#qr-tool" class="tool-link">
+                    Open Tool →
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PDF TOOL -->
+
+    <section class="tool-section" id="pdf-tool">
+
+        <p class="eyebrow">TOOL 01</p>
+        <h2>PDF Optimizer</h2>
+
+        <p class="section-description">
+            Re-save a PDF using optimized PDF structure.
+        </p>
+
+        <div class="tool-box">
+
+            <label for="pdfFile" class="upload-area">
+                <span class="upload-icon">📄</span>
+                <strong>Choose a PDF file</strong>
+                <span>Click here to browse your files</span>
+            </label>
+
+            <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf,application/pdf"
+            >
+
+            <p id="pdfFileName" class="file-name">
+                No file selected.
+            </p>
+
+            <button id="compressPdfBtn" class="action-button">
+                Optimize PDF
+            </button>
+
+            <p id="pdfStatus" class="status"></p>
+
+        </div>
+
+        <p class="tool-disclaimer">
+            Note: This performs basic PDF re-saving.
+            It does not guarantee a smaller file or recompress
+            embedded images.
+        </p>
+
+    </section>
+
+
+    <!-- IMAGE TOOL -->
+
+    <section class="tool-section" id="image-tool">
+
+        <p class="eyebrow">TOOL 02</p>
+        <h2>Image Compressor</h2>
+
+        <p class="section-description">
+            Reduce image size while controlling quality.
+        </p>
+
+        <div class="tool-box">
+
+            <label for="imageFile" class="upload-area">
+                <span class="upload-icon">🖼️</span>
+                <strong>Choose an image</strong>
+                <span>JPG, PNG, or WebP</span>
+            </label>
+
+            <input
+                type="file"
+                id="imageFile"
+                accept="image/jpeg,image/png,image/webp"
+            >
+
+            <p id="imageFileName" class="file-name">
+                No image selected.
+            </p>
+
+            <div class="setting-group">
+
+                <label for="imageQuality">
+                    Image quality:
+                    <strong id="qualityValue">70%</strong>
+                </label>
+
+                <input
+                    type="range"
+                    id="imageQuality"
+                    min="10"
+                    max="100"
+                    value="70"
+                >
+
+            </div>
+
+
+            <div class="setting-group">
+
+                <label for="imageFormat">
+                    Output format:
+                </label>
+
+                <select id="imageFormat">
+                    <option value="image/jpeg">JPEG</option>
+                    <option value="image/webp">WebP</option>
+                    <option value="image/png">PNG</option>
+                </select>
+
+            </div>
+
+            <button id="compressImageBtn" class="action-button">
+                Compress Image
+            </button>
+
+            <p id="imageStatus" class="status"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- QR TOOL -->
+
+    <section class="tool-section" id="qr-tool">
+
+        <p class="eyebrow">TOOL 03</p>
+        <h2>QR Code Generator</h2>
+
+        <p class="section-description">
+            Create a QR code from any text or link.
+        </p>
+
+        <div class="tool-box">
+
+            <label for="qrText">
+                Enter your text or link:
+            </label>
+
+            <textarea
+                id="qrText"
+                placeholder="https://example.com"
+                rows="4"
+            ></textarea>
+
+            <button id="generateQrBtn" class="action-button">
+                Generate QR Code
+            </button>
+
+            <div id="qrResult" class="qr-result"></div>
+
+            <button
+                id="downloadQrBtn"
+                class="action-button secondary-button"
+                hidden
+            >
+                Download QR Code
+            </button>
+
+            <p id="qrStatus" class="status"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <p class="eyebrow">OUR PURPOSE</p>
+
+        <h2>About Xulous</h2>
+
+        <p>
+            Xulous is a digital platform built to make
+            everyday online tasks simpler and more accessible.
+            We focus on practical tools and technology
+            education that help people learn, understand,
+            and get things done without unnecessary complexity.
+        </p>
+
+        <p class="privacy-note">
+            Your privacy matters. File processing happens
+            directly in your browser.
+        </p>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <a href="#home" class="logo">XULOUS<span>.</span></a>
+
+    <p>Simple tools. Smarter solutions.</p>
+
+    <p>© 2026 Xulous. All rights reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

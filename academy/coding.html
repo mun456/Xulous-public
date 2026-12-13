@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Academy | Xulous</title>
+    <link rel="stylesheet" href="coding.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="../index.html" class="logo">XULOUS</a>
+
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="#library">Code Library</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">XULOUS ACADEMY</p>
+
+        <h1>Explore Python Coding</h1>
+
+        <p>
+            Discover Python commands, understand what they do,
+            and learn how to use them through simple examples.
+        </p>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search code... (e.g. print, if, else)"
+                autocomplete="off"
+            >
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section" id="library">
+
+            <h2 id="catalogTitle">All Python Codes</h2>
+
+            <p id="codeCount">Loading codes...</p>
+
+            <div class="categories" id="categoryList"></div>
+
+            <div class="code-grid" id="codeGrid"></div>
+
+        </section>
+
+        <section class="lesson hidden" id="lessonSection">
+
+            <button class="back-button" id="backButton">
+                ← Back to Code Library
+            </button>
+
+            <div id="lessonContent"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Xulous. All rights reserved.</p>
+        <p>Learn something new every day.</p>
+    </footer>
+
+    <script src="coding.js"></script>
+
+</body>
+</html>

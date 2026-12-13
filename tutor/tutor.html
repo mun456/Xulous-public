@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xulous | AI Teacher</title>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="tutor.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">XULOUS<span>.</span></div>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="#chat">AI Teacher</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="teacher-container">
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <p class="eyebrow">YOUR PERSONAL LEARNING ASSISTANT</p>
+
+            <h1>Meet your AI Teacher.</h1>
+
+            <p>
+                Learn coding, computer hardware, and computer science
+                at your own pace.
+            </p>
+        </section>
+
+        <!-- Learning Settings -->
+        <section class="learning-settings">
+
+            <div class="setting-group">
+                <label for="subject">Choose a subject</label>
+
+                <select id="subject">
+                    <option value="coding">Coding</option>
+                    <option value="hardware">Computer Hardware</option>
+                    <option value="science">Computer Science</option>
+                </select>
+            </div>
+
+            <div class="setting-group">
+                <label for="level">Your learning level</label>
+
+                <select id="level">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- AI Chat -->
+        <section class="chat-container" id="chat">
+
+            <div class="chat-header">
+                <div class="teacher-avatar">X</div>
+
+                <div>
+                    <h2>Xulous AI Teacher</h2>
+                    <p>Your learning companion</p>
+                </div>
+
+                <span class="status">● Online</span>
+            </div>
+
+            <!-- Messages -->
+            <div class="chat-messages" id="chatMessages">
+
+                <div class="message teacher-message">
+                    <div class="message-avatar">X</div>
+
+                    <div class="message-content">
+                        <p>Hello! Welcome to Xulous! 👋</p>
+
+                        <p>
+                            I'm your personal AI Teacher.
+                            What would you like to learn today?
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Suggested Questions -->
+            <div class="suggestions">
+                <button type="button" class="suggestion-btn">
+                    Teach me Python
+                </button>
+
+                <button type="button" class="suggestion-btn">
+                    How does a CPU work?
+                </button>
+
+                <button type="button" class="suggestion-btn">
+                    Explain binary
+                </button>
+            </div>
+
+            <!-- Message Input -->
+            <form class="chat-input-area" id="chatForm">
+
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Ask your teacher anything..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="sendButton">
+                    Send
+                </button>
+
+            </form>
+
+            <p class="chat-disclaimer">
+                Xulous AI Teacher is an educational assistant.
+                Always check important information.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="hardware.js"></script>
+
+</body>
+</html>

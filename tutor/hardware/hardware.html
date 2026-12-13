@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Academy | Xulous</title>
+    <link rel="stylesheet" href="hardware.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="../index.html" class="logo">XULOUS</a>
+        <span>HARDWARE ACADEMY</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">XULOUS LEARNING CENTER</p>
+            <h1>Explore Computer Hardware</h1>
+            <p class="subtitle">
+                Discover the components that make computers work.
+                From the biggest parts to the smallest electronic components.
+            </p>
+        </section>
+
+        <section class="search-section">
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search components... e.g. CPU, CMOS battery, diode"
+                autocomplete="off"
+            >
+        </section>
+
+        <section class="category-section">
+            <h2>Browse Categories</h2>
+            <div class="category-list" id="categoryList"></div>
+        </section>
+
+        <section class="catalog-section" id="catalogSection">
+            <div class="section-heading">
+                <div>
+                    <h2 id="catalogTitle">All Components</h2>
+                    <p id="componentCount">Explore our hardware collection.</p>
+                </div>
+            </div>
+
+            <div class="component-grid" id="componentGrid"></div>
+        </section>
+
+        <section class="lesson-section hidden" id="lessonSection">
+            <button class="back-button" id="backButton">
+                ← Back to components
+            </button>
+
+            <div class="lesson-content" id="lessonContent"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Xulous. Learn how technology works.</p>
+    </footer>
+
+    <script src="hardware.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Academy | Xulous</title>
+    <link rel="stylesheet" href="computer-science.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="../index.html" class="logo">XULOUS</a>
+        <div class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="#library">Learning Library</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p class="eyebrow">XULOUS ACADEMY</p>
+        <h1>Computer Science Academy</h1>
+        <p>
+            Discover the technology behind computers, digital information,
+            networks, databases, and the modern digital world.
+        </p>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search lessons, concepts, or categories..."
+                autocomplete="off"
+            >
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="library">
+            <div class="library-heading">
+                <div>
+                    <p class="section-eyebrow">YOUR LEARNING SPACE</p>
+                    <h2>Explore the Library</h2>
+                    <p id="codeCount">Loading topics...</p>
+                </div>
+                <div class="library-label">COMPUTER SCIENCE</div>
+            </div>
+
+            <div class="learning-layout">
+
+                <aside class="category-sidebar">
+                    <div class="sidebar-heading">
+                        <h3>Learning Paths</h3>
+                        <p>Choose a subject to explore.</p>
+                    </div>
+
+                    <div id="categoryList" class="category-list"></div>
+
+                    <div class="sidebar-note">
+                        <strong>Keep exploring.</strong>
+                        <p>
+                            Every topic connects to something you use
+                            in everyday technology.
+                        </p>
+                    </div>
+                </aside>
+
+                <section class="category-content" id="categoryContent">
+                    <div id="categoryDetails"></div>
+                </section>
+
+            </div>
+        </section>
+
+        <section class="lesson hidden" id="lessonSection">
+            <button class="back-button" id="backButton">
+                ← Back to Library
+            </button>
+
+            <div id="lessonContent"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Xulous. All rights reserved.</p>
+        <p>Learn something new every day.</p>
+    </footer>
+
+    <script src="computer-science.js"></script>
+</body>
+</html>

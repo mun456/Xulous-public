@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Coding | Xulous</title>
+    <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="../../index.html" class="logo">XU<span>LOUS</span></a>
+        <div class="nav-links">
+            <a href="../coding.html">Coding Academy</a>
+            <a href="../../index.html">Home</a>
+        </div>
+    </nav>
+</header>
+
+<main class="lesson-container">
+
+    <p class="eyebrow">CODING ACADEMY / LESSON 01</p>
+
+    <h1>Introduction to <span>Coding</span></h1>
+
+    <p class="intro">
+        Before writing code, let's understand what coding actually is
+        and why computers need it.
+    </p>
+
+    <section class="lesson-box">
+        <h2>What is coding?</h2>
+
+        <p>
+            Coding is the process of writing instructions that tell
+            a computer what to do.
+        </p>
+
+        <p>
+            Think of it like giving instructions to someone.
+            If your instructions are clear, they can follow them.
+            Computers work in a similar way.
+        </p>
+    </section>
+
+    <section class="lesson-box">
+        <h2>Why do we need coding?</h2>
+
+        <p>Coding helps us create things such as:</p>
+
+        <ul>
+            <li>Websites</li>
+            <li>Mobile applications</li>
+            <li>Computer games</li>
+            <li>Software and programs</li>
+            <li>Systems that control machines</li>
+        </ul>
+    </section>
+
+    <section class="lesson-box">
+        <h2>Your first example</h2>
+
+        <p>Here is a simple Python instruction:</p>
+
+        <pre><code>print("Hello, world!")</code></pre>
+
+        <p>
+            This tells Python to display the words
+            "Hello, world!" on the screen.
+        </p>
+    </section>
+
+    <section class="lesson-box">
+        <h2>Check your understanding</h2>
+
+        <p>What is the main purpose of coding?</p>
+
+        <div class="quiz-options">
+            <button onclick="checkAnswer(this, false)">
+                A. To decorate a computer
+            </button>
+
+            <button onclick="checkAnswer(this, true)">
+                B. To give instructions to a computer
+            </button>
+
+            <button onclick="checkAnswer(this, false)">
+                C. To charge a computer
+            </button>
+        </div>
+
+        <p id="quiz-result"></p>
+    </section>
+
+    <a href="../coding.html" class="back-link">
+        ← Back to Coding Academy
+    </a>
+
+</main>
+
+<script>
+function checkAnswer(button, correct) {
+    const result = document.getElementById("quiz-result");
+    const buttons = document.querySelectorAll(".quiz-options button");
+
+    buttons.forEach(function(item) {
+        item.disabled = true;
+    });
+
+    if (correct) {
+        result.textContent = "Correct! Coding gives instructions to computers. Great job!";
+        result.style.color = "#4ade80";
+    } else {
+        result.textContent = "Not quite! Try reviewing the lesson and remember what coding does.";
+        result.style.color = "#f87171";
+    }
+}
+</script>
+
+</body>
+</html>
