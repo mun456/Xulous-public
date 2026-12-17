@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xulous-public.onrender.com/sitemap.xml
